@@ -9,4 +9,4 @@
 
 ## Release Notes
 
-- [Source release 2.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2)
+- Version 2.2([tag](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2))
