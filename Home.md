@@ -1,6 +1,6 @@
 ## 使用說明
 
-- 基本使用，請參考 [macOS 版本的 wiki](https://github.com/openvanilla/McBopomofo/wiki)
+- 基本使用，目前請參考 [macOS 版本使用手冊](https://github.com/openvanilla/McBopomofo/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 
 ## 安裝說明
 
