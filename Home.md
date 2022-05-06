@@ -8,8 +8,10 @@
 - [Arch Linux](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Arch-Linux-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
 - Debian (new, in unstable): https://ftp-master.debian.org/new/fcitx5-mcbopomofo_2.2.1-1.html
 - [Raspberry Pi](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Raspberry-Pi-OS)
-- Ubuntu 21.10: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
-- Ubuntu 20.04 LTS: 請參考上述 README 「[Ubuntu 20.04 LTS 上的編譯方式](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#ubuntu-2004-lts-%E4%B8%8A%E7%9A%84%E7%B7%A8%E8%AD%AF%E6%96%B9%E5%BC%8F)」一節
+- Ubuntu
+  - [在 Ubuntu 中安裝 fcitx5](wiki/在-Ubuntu-中安裝-fcitx5)
+  - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
+  - Ubuntu 20.04 LTS: 請參考上述 README 「[Ubuntu 20.04 LTS 上的編譯方式](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#ubuntu-2004-lts-%E4%B8%8A%E7%9A%84%E7%B7%A8%E8%AD%AF%E6%96%B9%E5%BC%8F)」一節
 
 ## Release Notes
 
