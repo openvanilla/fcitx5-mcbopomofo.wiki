@@ -6,3 +6,18 @@
 * 請先參考 [微軟的官方說明](https://docs.microsoft.com/zh-tw/windows/wsl/install)，尤其是當中「從 WSL 1 升級至 WSL　2 的版本」這一段。在命令提示視窗中，輸入 `wsl --set-version 2`　指令，您也可能需要額外安裝的套件。
 * 接著，打開 Microsoft Store，[安裝 Ubuntu 22.04 LTS](https://www.microsoft.com/store/productId/9PN20MSR04DW)。
 * 在第一次啟動之後，先更新一次系統。請輸入 `sudo apt update` 與 `sudo apt upgrade`
+
+## 安裝 fcitx5 與必要工具
+
+接下來請使用 apt 指令安裝 fcitx5 輸入法框架，以及各種需要的工具
+
+    sudo apt install fonts-noto-cjk fonts-noto-color-emoji
+    sudo apt install clang
+    sudo apt install cmake extra-cmake-modules gettext libfmt-dev
+    sudo apt install -y fcitx5 libfcitx5core-dev libfcitx5config-dev libfcitx5utils-dev
+
+然後，我們可以用 `im-config`　指令，要求系統將輸入法切換成 fcitx5。
+
+## 解決 fcitx5 無法啟動的問題
+
+如果在 WSL2/Ubuntu 的命令提示字元下，馬上輸入 `fcitx5` 指令，會發現無法正確啟動 fcitx5；原因是，在 WSL2　下，還無法正確使用 fcitx5 的 wayland 支援，所以，我們可以先透過 `fcitx5 --disable=wayland` 指令，先把 fcitx5 跑起來，接著，透過 `fcitx5-config-qt` 指令，叫出設定工具，關閉 wayland 支援。
