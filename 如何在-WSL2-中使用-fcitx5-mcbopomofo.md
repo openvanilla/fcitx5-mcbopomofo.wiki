@@ -14,10 +14,12 @@
 
 接下來請使用 apt 指令安裝 fcitx5 輸入法框架，以及各種需要的工具
 
-    sudo apt install fonts-noto-cjk fonts-noto-color-emoji
-    sudo apt install clang
-    sudo apt install cmake extra-cmake-modules gettext libfmt-dev
-    sudo apt install -y fcitx5 libfcitx5core-dev libfcitx5config-dev libfcitx5utils-dev
+``` bash
+sudo apt install fonts-noto-cjk fonts-noto-color-emoji # 安裝字體
+sudo apt install clang # 安裝開發工具
+sudo apt install cmake extra-cmake-modules gettext libfmt-dev # 安裝開發工具
+sudo apt install -y fcitx5 libfcitx5core-dev libfcitx5config-dev libfcitx5utils-dev # 安裝 fcitx5
+```
 
 然後，我們可以用 `im-config`　指令，要求系統將輸入法切換成 fcitx5。
 
