@@ -29,6 +29,8 @@ sudo apt install -y fcitx5 libfcitx5core-dev libfcitx5config-dev libfcitx5utils-
 
 關閉 wayland 支援的方式是，在 fcitx5 設定工具的第三個分頁 "Addons"　中，在搜尋框當中，輸入 wayland 關鍵字，然後勾選畫面左下角的 "Show advanced options"，就可以看到在 wayland 選項前有一個 checkbox，我們便可以用這個 checkbox 選擇不要啟用 wayland 支援。
 
+![wsl-fcitx5-settings](https://user-images.githubusercontent.com/53011/170738582-61ec55cb-9252-4d57-8bc1-a21f656d2e43.png)
+
 當我們重新直接輸入 fcitx5 命令，就可以在各種應用程式中打字了。
 
 ## 安裝 fctix5-mcbopomofo
