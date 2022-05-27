@@ -25,7 +25,7 @@ sudo apt install -y fcitx5 libfcitx5core-dev libfcitx5config-dev libfcitx5utils-
 
 ## 解決 fcitx5 無法啟動的問題
 
-如果在 WSL2/Ubuntu 的命令提示字元下，馬上輸入 `fcitx5` 指令，會發現無法正確啟動 fcitx5；原因是，在 WSL2　下，還無法正確使用 fcitx5 的 wayland 支援，所以，我們可以先透過 `fcitx5 --disable=wayland` 指令，先把 fcitx5 跑起來，接著，透過 `fcitx5-config-qt` 指令，叫出設定工具，關閉 wayland 支援。
+目前（2022 年 5 月），如果在 WSL2/Ubuntu 的命令提示字元下，馬上輸入 `fcitx5` 指令，會發現無法正確啟動 fcitx5；原因是，在 WSL2 下，還無法正確使用 fcitx5 的 wayland 支援，所以，我們可以先透過 `fcitx5 --disable=wayland` 指令，先把 fcitx5 跑起來，接著，透過 `fcitx5-config-qt` 指令，叫出設定工具，關閉 wayland 支援。
 
 關閉 wayland 支援的方式是，在 fcitx5 設定工具的第三個分頁 "Addons"　中，在搜尋框當中，輸入 wayland 關鍵字，然後勾選畫面左下角的 "Show advanced options"，就可以看到在 wayland 選項前有一個 checkbox，我們便可以用這個 checkbox 選擇不要啟用 wayland 支援。
 
