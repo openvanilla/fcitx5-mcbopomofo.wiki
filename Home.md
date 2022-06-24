@@ -6,7 +6,6 @@
 ## 安裝說明
 
 - [Arch Linux](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Arch-Linux-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
-- Debian (new, in unstable): https://ftp-master.debian.org/new/fcitx5-mcbopomofo_2.2.1-1.html
 - [Raspberry Pi](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Raspberry-Pi-OS)
 - Ubuntu
   - [在 Ubuntu 中安裝 fcitx5](wiki/在-Ubuntu-中安裝-fcitx5)
@@ -16,6 +15,7 @@
 
 ## Release Notes
 
+- [2.3](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.3)
 - [2.2.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2.2)
 - [2.2.1](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2.1)
 - [2.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2)
