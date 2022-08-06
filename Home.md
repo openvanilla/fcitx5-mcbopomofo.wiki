@@ -10,7 +10,7 @@
 - Ubuntu
   - [在 Ubuntu 中安裝 fcitx5](wiki/在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
-  - Ubuntu 20.04 LTS: 請參考上述 README 「[Ubuntu 20.04 LTS 上的編譯方式](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#ubuntu-2004-lts-%E4%B8%8A%E7%9A%84%E7%B7%A8%E8%AD%AF%E6%96%B9%E5%BC%8F)」一節
+  - [Ubuntu 20.04 LTS](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Ubuntu-20.04-LTS-%E4%B8%8A%E7%9A%84%E7%B7%A8%E8%AD%AF%E6%96%B9%E5%BC%8F)
 - [WSL2 (Windows Subsystem for Linux)](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-WSL2-%E4%B8%AD%E4%BD%BF%E7%94%A8-fcitx5-mcbopomofo)
 
 ## Release Notes
