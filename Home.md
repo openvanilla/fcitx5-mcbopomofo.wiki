@@ -15,6 +15,10 @@
 
 ## Release Notes
 
+- [2.5.1](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.5.1)
+- [2.5](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.5)
+- [2.4.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.4.2)
+- [2.4.1](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.4.1)
 - [2.4](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.4)
 - [2.3](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.3)
 - [2.2.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.2.2)
