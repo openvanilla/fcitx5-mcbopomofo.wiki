@@ -6,7 +6,8 @@
 1. 安裝 fcitx5, CMake, 以及以下開發用模組：
 
 ```
-sudo dnf install fcitx5 fcitx5-configtool fcitx5-autostart fcitx5-devel cmake extra-cmake-modules gettext fmt-devel
+sudo dnf install fcitx5 fcitx5-configtool fcitx5-autostart \
+                 fcitx5-devel cmake extra-cmake-modules gettext fmt-devel
 ```
 
 2. 然後在本專案的 git 目錄下執行以下指令：
