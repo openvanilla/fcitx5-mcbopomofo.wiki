@@ -1,0 +1,20 @@
+感謝 @jimchen5209 提供的安裝說明：
+
+最近在嘗試 fedora 然後想安裝小麥輸入法，目前有試出一個安裝的方案。
+方法跟 [README](https://github.com/openvanilla/fcitx5-mcbopomofo#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 上的差不多，只差在相依安裝的方式不同
+
+1. 安裝 fcitx5, CMake, 以及以下開發用模組：
+
+```
+sudo dnf install fcitx5 fcitx5-configtool fcitx5-autostart fcitx5-devel cmake extra-cmake-modules gettext fmt-devel
+```
+
+2. 然後在本專案的 git 目錄下執行以下指令：
+
+```
+mkdir -p build
+cd build
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Debug
+make
+sudo make install
+```
