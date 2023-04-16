@@ -1,4 +1,4 @@
-感謝 @jimchen5209 提供的[安裝說明](https://github.com/openvanilla/fcitx5-mcbopomofo/issues/77)：
+感謝 [@jimchen5209](https://github.com/jimchen5209) 提供的[安裝說明](https://github.com/openvanilla/fcitx5-mcbopomofo/issues/77)：
 
 最近在嘗試 fedora 然後想安裝小麥輸入法，目前有試出一個安裝的方案。
 方法跟 [README](https://github.com/openvanilla/fcitx5-mcbopomofo#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 上的差不多，只差在相依安裝的方式不同
