@@ -6,6 +6,7 @@
 ## 安裝說明
 
 - [Arch Linux](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Arch-Linux-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
+- [Fedora](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Fedora-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
 - [Raspberry Pi](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Raspberry-Pi-OS)
 - Ubuntu
   - [在 Ubuntu 中安裝 fcitx5](wiki/在-Ubuntu-中安裝-fcitx5)
