@@ -7,6 +7,8 @@
 
 - [Arch Linux](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Arch-Linux-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
 - [Fedora](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Fedora-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
+- [Flatpak](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Flatpak)
+- [FreeBSD](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/FreeBSD)
 - [Raspberry Pi](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Raspberry-Pi-OS)
 - Ubuntu
   - [在 Ubuntu 中安裝 fcitx5](wiki/在-Ubuntu-中安裝-fcitx5)
@@ -16,6 +18,7 @@
 
 ## Release Notes
 
+- [2.5.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.5.2)
 - [2.5.1](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.5.1)
 - [2.5](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.5)
 - [2.4.2](https://github.com/openvanilla/fcitx5-mcbopomofo/releases/tag/2.4.2)
