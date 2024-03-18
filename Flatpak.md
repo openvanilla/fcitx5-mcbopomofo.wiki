@@ -53,7 +53,7 @@ Layout=
 然後就可以執行 fcitx5 了：
 
 ```
-flatpak run --user org.fcitx5.Fcitx5
+flatpak run --user org.fcitx.Fcitx5
 ```
 
 ## 手動更改小麥注音的設定
