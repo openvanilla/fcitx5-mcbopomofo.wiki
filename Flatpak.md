@@ -15,7 +15,7 @@ flatpak install --user flathub org.fcitx.Fcitx5
 
 然後就可以安裝小麥注音了：
 
-```
+```bash
 flatpak install --user flathub org.fcitx.Fcitx5.Addon.McBopomofo
 ```
 
@@ -52,7 +52,7 @@ Layout=
 
 然後就可以執行 fcitx5 了：
 
-```
+```bash
 flatpak run --user org.fcitx.Fcitx5
 ```
 
