@@ -21,47 +21,12 @@ flatpak install --user flathub org.fcitx.Fcitx5.Addon.McBopomofo
 
 （上述 flatpak 指令，如果省略 `--user` 選項，flatpak 會將 fcitx5 以及小麥注音安裝到系統空間，供所有機器上的用戶使用。）
 
-## 設定 fcitx5
+## 執行 fcitx5
 
-從 flatpak 安裝的 fcitx5，可能需要手動更改設定檔，才能將小麥注音加入啟用的輸入法列表中。以下是修改 `~/.config/fcitx5/profile` 的範例，注意我們如何加入一個新的 `[Groups/0/Items/1]` 群組：
-
-```
-[Groups/0]
-# Group Name
-Name=Default
-# Layout
-Default Layout=us
-# Default Input Method
-DefaultIM=keyboard-us
-
-[Groups/0/Items/0]
-# Name
-Name=keyboard-us
-# Layout
-Layout=
-
-[Groups/0/Items/1]
-# Name
-Name=mcbopomofo
-# Layout
-Layout=
-
-[GroupOrder]
-0=Default
-```
-
-然後就可以執行 fcitx5 了：
+執行以下指令就可以了：
 
 ```bash
 flatpak run --user org.fcitx.Fcitx5
-```
-
-## 手動更改小麥注音的設定
-
-小麥注音預設使用標準鍵盤配置。如果 flatpak 安裝的 fcitx5 沒有 GUI 設定工具，要更改小麥注音設定，就得手動更改（或新增）`~/.config/fcitx5/conf/mcbopomofo.conf` 檔案。例如以下設定，可將鍵盤配置改為倚天：
-
-```
-BopomofoKeyboardLayout=eten
 ```
 
 ## X Desktop 輸入法設定
