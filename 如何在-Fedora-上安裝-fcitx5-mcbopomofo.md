@@ -4,7 +4,7 @@
 
 1. 安裝 fcitx5, CMake, 以及以下開發用模組：
 
-```
+```sh
 sudo dnf install fcitx5 fcitx5-configtool fcitx5-devel \
                  cmake extra-cmake-modules gettext fmt-devel \
                  libicu-devel json-c-devel
@@ -12,7 +12,7 @@ sudo dnf install fcitx5 fcitx5-configtool fcitx5-devel \
 
 2. 然後在本專案的 git 目錄下執行以下指令：
 
-```
+```sh
 mkdir -p build
 cd build
 cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Debug
