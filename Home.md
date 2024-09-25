@@ -1,6 +1,6 @@
 ## 使用說明
 
-- 基本使用，目前請參考 [macOS 版本使用手冊](https://github.com/openvanilla/McBopomofo/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
+- 基本使用，請參考 [使用手冊](wiki/使用手冊)，如有不足，也可以參考 [macOS 版本使用手冊](https://github.com/openvanilla/McBopomofo/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 - [常見問題](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C)：自訂詞庫檔案位置、常見疑難雜症等等
 
 ## 安裝說明
