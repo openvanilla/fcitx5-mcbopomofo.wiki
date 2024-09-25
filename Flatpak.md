@@ -10,6 +10,7 @@
 # 將 flathub 這個 repo 加到 flatpak 的 user space remote 設定中，這個步驟只需要做一次：
 flatpak remote-add --if-not-exists --user flathub https://flathub.org/repo/flathub.flatpakrepo
 
+# 安裝 fcitx5 到 user space：
 flatpak install --user flathub org.fcitx.Fcitx5
 ```
 
@@ -40,8 +41,3 @@ export XMODIFIERS=@im=xim
 export GTK_IM_MODULE=xim
 export QT_IM_MODULE=xim
 ```
-
-
-
-
-
