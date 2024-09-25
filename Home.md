@@ -17,7 +17,7 @@
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
   - Ubuntu 20.04 的 fcitx 版本比較舊，請參考 [Ubuntu 20.04 LTS 上編譯](wiki/如何在-Ubuntu-20.04-LTS-上編譯)
   - 以上安裝方式適用 Ubuntu、Xubuntu、Lubuntu、Ubuntu Mate…等不同發行版本
-  - 以上安裝方式也適用於 Debian 發行版本
+  - 以上安裝方式也適用於 [Debian](https://www.debian.org/)、[Zorin](https://zorin.com/os/)、[Pop!\_OS](https://pop.system76.com/) 等發行版本
 - [WSL2 (Windows Subsystem for Linux)](wiki/如何在-WSL2-中安裝-fcitx5-mcbopomofo)
 
 ## Release Notes
