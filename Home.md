@@ -9,9 +9,9 @@
 
 - [Flatpak](wiki/Flatpak)：在 Ubuntu、Fedora、Manjaro 等發行版本上，可以使用 Flatpak 安裝小麥注音輸入法
 - [Arch Linux](wiki/如何在-Arch-Linux-上安裝-fcitx5-mcbopomofo)
-- [Fedora](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Fedora-%E4%B8%8A%E5%AE%89%E8%A3%9D-fcitx5-mcbopomofo)
+- [Fedora](wiki/如何在-Fedora-上安裝-fcitx5-mcbopomofo)
 - [FreeBSD](wiki/如何在-FreeBSD-上安裝-fcitx5-mcbopomofo)
-- [Raspberry Pi](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/Raspberry-Pi-OS)
+- [Raspberry Pi](wiki/Raspberry-Pi-OS)
 - Ubuntu
   - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](wiki/如何在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
