@@ -11,7 +11,7 @@
 - [Arch Linux](wiki/如何在-Arch-Linux-上安裝-fcitx5-mcbopomofo)
 - [Fedora](wiki/如何在-Fedora-上安裝-fcitx5-mcbopomofo)
 - [FreeBSD](wiki/如何在-FreeBSD-上安裝-fcitx5-mcbopomofo)
-- [Raspberry Pi](wiki/Raspberry-Pi-OS)
+- [Raspberry Pi](wiki/如何在-Raspberry-Pi-OS-上安裝-fcitx5-mcbopomofo)
 - Ubuntu
   - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](wiki/如何在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
