@@ -16,7 +16,7 @@
   - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](wiki/如何在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
   - Ubuntu 20.04 的 fcitx 版本比較舊，請參考 [Ubuntu 20.04 LTS 上編譯](wiki/如何在-Ubuntu-20.04-LTS-上編譯)
-- [WSL2 (Windows Subsystem for Linux)](wiki/何在-WSL2-中安裝-fcitx5-mcbopomofo)
+- [WSL2 (Windows Subsystem for Linux)](wiki/如何在-WSL2-中安裝-fcitx5-mcbopomofo)
 
 ## Release Notes
 
