@@ -12,6 +12,7 @@
 - [Fedora](wiki/如何在-Fedora-上安裝-fcitx5-mcbopomofo)
 - [FreeBSD](wiki/如何在-FreeBSD-上安裝-fcitx5-mcbopomofo)
 - [Manjaro](wiki/如何在-Manjaro-上安裝-fcitx5-mcbopomofo)
+- [NixOS](https://github.com/openvanilla/fcitx5-mcbopomofo/wiki/NixOS)
 - [Raspberry Pi](wiki/如何在-Raspberry-Pi-OS-上安裝-fcitx5-mcbopomofo)
 - Ubuntu
   - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](wiki/如何在-Ubuntu-中安裝-fcitx5)
