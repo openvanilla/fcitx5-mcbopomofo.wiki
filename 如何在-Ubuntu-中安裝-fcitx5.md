@@ -1,3 +1,7 @@
+- [使用 apt 安裝 fcitx5](#使用-apt-安裝-fcitx5)
+- [切換到 fcitx5](#切換到-fcitx5)
+- [安裝小麥注音輸入法](#安裝小麥注音輸入法)
+
 ## 使用 apt 安裝 fcitx5
 
 在安裝 fcitx5 版本的小麥注音之前，自然需要先安裝 [fcitx5](https://fcitx-im.org/wiki/Fcitx_5)。在 Ubuntu 下，您可以使用 apt 指令安裝，

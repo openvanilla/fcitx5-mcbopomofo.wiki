@@ -1,3 +1,7 @@
+- [安裝相關套件](#安裝相關套件)
+- [編譯](#編譯)
+- [在 Fedora 的 Gnome 桌面環境中使用 fcitx5](#在-fedora-的-gnome-桌面環境中使用-fcitx5)
+
 ![Fedora](images/fedora.png)
 
 感謝 [@jimchen5209](https://github.com/jimchen5209) 提供的[安裝說明](https://github.com/openvanilla/fcitx5-mcbopomofo/issues/124)：

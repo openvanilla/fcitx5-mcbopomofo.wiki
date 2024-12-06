@@ -1,3 +1,7 @@
+- [從原始檔組譯安裝](#從原始檔組譯安裝)
+- [螢幕截圖](#螢幕截圖)
+- [移除編譯時的大量警告](#移除編譯時的大量警告)
+
 以下說明在 Raspberry Pi OS (Debian version 11 "bulleye") 安裝小麥注音的方式：
 
 ## 從原始檔組譯安裝
@@ -7,7 +11,6 @@
 ## 螢幕截圖
 
 ![mcbopomofo-on-raspberry-pi](https://user-images.githubusercontent.com/25210/161346123-8b82412e-186b-4ff0-8306-7d24f82898fe.png)
-
 
 ## 移除編譯時的大量警告
 
@@ -25,7 +28,7 @@
 ```
 include(ECMUninstallTarget)
 
-# 加入這行即可關閉編譯警告 
+# 加入這行即可關閉編譯警告
 set (CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wno-psabi")
 
 option(ENABLE_TEST "Build Test" On)

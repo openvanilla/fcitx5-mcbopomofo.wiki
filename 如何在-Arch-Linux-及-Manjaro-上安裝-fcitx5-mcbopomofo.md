@@ -1,3 +1,9 @@
+- [使用 PKGBUILD 安裝](#使用-pkgbuild-安裝)
+- [從程式碼編譯安裝](#從程式碼編譯安裝)
+  - [安裝相關套件](#安裝相關套件)
+  - [編譯](#編譯)
+  - [在 fcitx5 設定中啟用小麥注音輸入法](#在-fcitx5-設定中啟用小麥注音輸入法)
+
 ## 使用 PKGBUILD 安裝
 
 感謝 [@xatier](https://github.com/xatier) 提供 Arch Linux 上的 `PKGBUILD`。
@@ -54,4 +60,3 @@ sudo make install
 請輸入 `fcitx5-configtool`，然後在「Input Method」中，點選「+ Add Input Method」，然後選擇「小麥注音」。
 
 [[images/manjaro.png|alt=小麥注音輸入法設定]]
-

@@ -1,3 +1,7 @@
+- [透過 flatpak 安裝 fcitx5 以及小麥注音](#透過-flatpak-安裝-fcitx5-以及小麥注音)
+- [執行 fcitx5](#執行-fcitx5)
+- [X Desktop 輸入法設定](#x-desktop-輸入法設定)
+
 小麥注音從 2023 年五月開始提供 Flatpak 的安裝套件。如果你用的 Linux distro 上面沒有 fcitx5 的現成套件，可以考慮透過 Flatpak 來安裝。
 
 要安裝 Flatpak，請參閱 [Flatpak 官網上的說明](https://flatpak.org/setup/)。以下假定你已經有 `flatpak` 指令可用。
