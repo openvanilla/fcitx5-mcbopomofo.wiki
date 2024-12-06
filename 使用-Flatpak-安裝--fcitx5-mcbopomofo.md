@@ -24,7 +24,13 @@ flatpak install --user flathub org.fcitx.Fcitx5
 flatpak install --user flathub org.fcitx.Fcitx5.Addon.McBopomofo
 ```
 
-（上述 flatpak 指令，如果省略 `--user` 選項，flatpak 會將 fcitx5 以及小麥注音安裝到系統空間，供所有機器上的用戶使用。）
+上述 flatpak 指令，如果省略 `--user` 選項，flatpak 會將 fcitx5 以及小麥注音安裝到系統空間，供所有機器上的用戶使用。也就是：
+
+```bash
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub org.fcitx.Fcitx5
+flatpak install flathub org.fcitx.Fcitx5.Addon.McBopomofo
+```
 
 ## 執行 fcitx5
 
@@ -33,6 +39,8 @@ flatpak install --user flathub org.fcitx.Fcitx5.Addon.McBopomofo
 ```bash
 flatpak run --user org.fcitx.Fcitx5
 ```
+
+如果是在 KDE 桌面上，應該馬上就可以看到 fcitx5 的 icon 出現在系統 tray 上。如果是在 GNOME 桌面上，可能需要先安裝 [Gnome Input Method Panel](https://extensions.gnome.org/extension/261/kimpanel/) 這個套件，才能看到系統 tray 上的 icon。
 
 ## X Desktop 輸入法設定
 
