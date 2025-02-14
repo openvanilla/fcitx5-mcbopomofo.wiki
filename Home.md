@@ -7,12 +7,13 @@
 
 小麥注音輸入法的 fcitx5 版本基於 fcitx5 框架，因此，只要是能夠執行 fcitx5 的環境，都可以使用小麥注音輸入法。包括多種的 Linux 發行版、FreeBSD、Raspberry Pi 等等。
 
-- [Flatpak](使用-Flatpak-安裝--fcitx5-mcbopomofo)：在 Ubuntu、Fedora、Manjaro …等許多發行版本上，可以使用 Flatpak 安裝小麥注音輸入法
 - [Arch Linux/Manjaro](如何在-Arch-Linux-及-Manjaro-上安裝-fcitx5-mcbopomofo)
 - [Fedora](如何在-Fedora-上安裝-fcitx5-mcbopomofo)
+- [Flatpak](使用-Flatpak-安裝--fcitx5-mcbopomofo)：在 Ubuntu、Fedora、Manjaro …等許多發行版本上，可以使用 Flatpak 安裝小麥注音輸入法
 - [FreeBSD](如何在-FreeBSD-上安裝-fcitx5-mcbopomofo)
 - [NixOS](如何在-NixOS-上安裝-fcitx5-mcbopomofo)
 - [Raspberry Pi](如何在-Raspberry-Pi-OS-上安裝-fcitx5-mcbopomofo)
+- [Slackware](如何在-Slackware-上安裝-fcitx5‐mcbopomofo)
 - Ubuntu
   - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](如何在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
