@@ -1,6 +1,6 @@
-# 使用 Copr 第三方套件庫安裝
+# 使用 COPR 第三方套件庫安裝
 
-感謝 [apicalshark 提供 Copr 套件](https://github.com/openvanilla/fcitx5-mcbopomofo/discussions/178)。
+感謝 [apicalshark 提供 COPR 套件](https://github.com/openvanilla/fcitx5-mcbopomofo/discussions/178)。
 
 ```bash
 sudo dnf install fcitx5  # 還沒安裝 fcitx5 的話，先安裝 fcitx5
