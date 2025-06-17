@@ -1,3 +1,18 @@
+# 使用 Copr 第三方套件庫安裝
+
+感謝 [apicalshark 提供 Copr 套件](https://github.com/openvanilla/fcitx5-mcbopomofo/discussions/178)。
+
+```bash
+sudo dnf install fcitx5  # 還沒安裝 fcitx5 的話，先安裝 fcitx5
+
+sudo dnf copr enable apicalshark/fcitx5-mcbopomofo
+sudo dnf install fcitx5-mcbopomofo
+```
+
+詳細套件資訊可參閱: https://copr.fedorainfracloud.org/coprs/apicalshark/fcitx5-mcbopomofo/
+
+# 從原始碼安裝
+
 - [安裝相關套件](#安裝相關套件)
 - [編譯](#編譯)
 - [在 Fedora 的 Gnome 桌面環境中使用 fcitx5](#在-fedora-的-gnome-桌面環境中使用-fcitx5)
