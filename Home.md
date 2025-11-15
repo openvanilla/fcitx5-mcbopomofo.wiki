@@ -21,3 +21,8 @@
   - 除了 Ubuntu 之外，以上安裝方式適用其他 Ubuntu 發行版本，像是 Xubuntu、Lubuntu、Ubuntu Mate…
   - 以上安裝方式也適用於 [Debian](https://www.debian.org/)、[Zorin](https://zorin.com/os/)、[Pop!\_OS](https://pop.system76.com/)、[Linux Mint](https://www.linuxmint.com/) 等發行版本
 - [WSL2 (Windows Subsystem for Linux)](如何在-WSL2-中安裝-fcitx5-mcbopomofo)
+
+## 開發相關
+
+- 小麥注音 fctix 版本的鍵盤事件邏輯、演算法以及狀態機設計，大致與其他平台上的版本相同，請參考 macOS 版本的 [程式架構](https://github.com/openvanilla/McBopomofo/wiki/%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B)
+- 詞庫相關部分，請參見 [詞庫開發說明](https://github.com/openvanilla/McBopomofo/wiki/%E8%A9%9E%E5%BA%AB%E9%96%8B%E7%99%BC%E8%AA%AA%E6%98%8E)
