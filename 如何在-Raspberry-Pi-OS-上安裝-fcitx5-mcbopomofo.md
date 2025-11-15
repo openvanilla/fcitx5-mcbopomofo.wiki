@@ -2,7 +2,7 @@
 - [螢幕截圖](#螢幕截圖)
 - [移除編譯時的大量警告](#移除編譯時的大量警告)
 
-以下說明在 Raspberry Pi OS (Debian version 11 "bulleye") 安裝小麥注音的方式：
+以下說明在 Raspberry Pi OS (Debian version 11 "bullseye") 安裝小麥注音的方式：
 
 ## 從原始檔組譯安裝
 
