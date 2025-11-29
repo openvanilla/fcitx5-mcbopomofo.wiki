@@ -23,5 +23,11 @@
 - [WSL2 (Windows Subsystem for Linux)](如何在-WSL2-中安裝-fcitx5-mcbopomofo)
 - Crostini：在 Chromebook 上，也有一套 Linux 環境 Crostini，裡頭的發行版本是 Debian。雖然也可以用上述在 Debian/Ubuntu 上的方式安裝 fcitx5 再安裝 fcitx5-mcbopomofo，但小麥其實有 Chrome OS 版本，可以使用這個版本在 Crostini 中打字。請參考 [在 Crostini 當中使用 Chrome OS 的輸入法](https://github.com/openvanilla/McBopomofoWeb/wiki/%E5%9C%A8-Crostini-%E7%95%B6%E4%B8%AD%E4%BD%BF%E7%94%A8-Chrome-OS-%E7%9A%84%E8%BC%B8%E5%85%A5%E6%B3%95)
 
+## 問題回報
+
+由於這個版本的詞庫，與 macOS 版本共用，因此，詞庫相關的問題，請回報到 [McBopomofo 的 issue tracker](https://github.com/openvanilla/McBopomofo/issues)
+
+## 開發相關
+
 - 小麥注音 fctix 版本的鍵盤事件邏輯、演算法以及狀態機設計，大致與其他平台上的版本相同，請參考 macOS 版本的 [程式架構](https://github.com/openvanilla/McBopomofo/wiki/%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B)
 - 詞庫相關部分，請參見 [詞庫開發說明](https://github.com/openvanilla/McBopomofo/wiki/%E8%A9%9E%E5%BA%AB%E9%96%8B%E7%99%BC%E8%AA%AA%E6%98%8E)
