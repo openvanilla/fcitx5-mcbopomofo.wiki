@@ -11,7 +11,7 @@
 
 - 請先用系統管理員權限打開一個命令提示視窗，然後輸入 `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`，啟用 WSL 功能。
 - 請先參考 [微軟的官方說明](https://docs.microsoft.com/zh-tw/windows/wsl/install)，尤其是當中「從 WSL 1 升級至 WSL 2 的版本」這一段。在命令提示視窗中，輸入 `wsl --set-version 2`　指令，您也可能需要額外安裝的套件。
-- 接著，打開 Microsoft Store，[安裝 Ubuntu 22.04 LTS](https://www.microsoft.com/store/productId/9PN20MSR04DW)。
+- 接著，打開 Microsoft Store，安裝 [Ubuntu 22.04 LTS](https://www.microsoft.com/store/productId/9PN20MSR04DW) 以上版本，更新的版本則包括 [Ubuntu 24.04.1 LTS](https://apps.microsoft.com/detail/9nz3klhxdjp5?hl=zh-TW&gl=TW)
 - 在第一次啟動之後，先更新一次系統。請輸入 `sudo apt update` 與 `sudo apt upgrade`
 
 ## 安裝 fcitx5 與必要工具
