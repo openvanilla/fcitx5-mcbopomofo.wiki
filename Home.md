@@ -13,9 +13,9 @@
 - [FreeBSD](如何在-FreeBSD-上安裝-fcitx5-mcbopomofo)
 - [NixOS](如何在-NixOS-上安裝-fcitx5-mcbopomofo)
 - [Raspberry Pi](如何在-Raspberry-Pi-OS-上安裝-fcitx5-mcbopomofo)
-- [Slackware](如何在-Slackware-上安裝-fcitx5‐mcbopomofo)
+- [Slackware](如何在-Slackware-上安裝-fcitx5-mcbopomofo)
 - Ubuntu
-  - 在安裝小麥輸入法之前，需要先裝安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](如何在-Ubuntu-中安裝-fcitx5)
+  - 在安裝小麥輸入法之前，需要先安裝 fcitx5，請參考：[如何在 Ubuntu 中安裝 fcitx5](如何在-Ubuntu-中安裝-fcitx5)
   - Ubuntu 21.10 以上版本: 請參考 [README](https://github.com/openvanilla/fcitx5-mcbopomofo/blob/master/README.md#%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F) 從原始碼編譯安裝
   - Ubuntu 20.04 的 fcitx 版本比較舊，請參考 [Ubuntu 20.04 LTS 上編譯](wiki/如何在-Ubuntu-20.04-LTS-上編譯)
   - 除了 Ubuntu 之外，以上安裝方式適用其他 Ubuntu 發行版本，像是 Xubuntu、Lubuntu、Ubuntu Mate…
@@ -29,5 +29,5 @@
 
 ## 開發相關
 
-- 小麥注音 fctix 版本的鍵盤事件邏輯、演算法以及狀態機設計，大致與其他平台上的版本相同，請參考 macOS 版本的 [程式架構](https://github.com/openvanilla/McBopomofo/wiki/%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B)
+- 小麥注音 fcitx 版本的鍵盤事件邏輯、演算法以及狀態機設計，大致與其他平台上的版本相同，請參考 macOS 版本的 [程式架構](https://github.com/openvanilla/McBopomofo/wiki/%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B)
 - 詞庫相關部分，請參見 [詞庫開發說明](https://github.com/openvanilla/McBopomofo/wiki/%E8%A9%9E%E5%BA%AB%E9%96%8B%E7%99%BC%E8%AA%AA%E6%98%8E)
